@@ -5,42 +5,45 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Road Farmer: Privacy Policy</h1>
-<p>Effective date: 2026-12-11</p>
-<p>ClickPlay Games ("we") publishes the Android game "Road Farmer" (package <code>com.clickplay.roadfarmer</code>). This policy explains what data is handled when you play the current Godot remake build. It is based on what the shipped code actually does.</p>
+<p>Effective date: 2026-12-14</p>
+<p>ClickPlay Games ("we") publishes the Android game "Road Farmer" (package <code>com.clickplay.roadfarmer</code>). This policy explains what data is handled when you play the current Godot remake build, based on what the shipped code actually does.</p>
 <h2>1. Summary</h2>
 <ul>
-<li>The game has no account and no sign-in. We do not ask for your name, e-mail, phone number, contacts, photos, microphone or precise location.</li>
-<li>We run no game server. This build uses no advertising SDK, no in-app purchase / billing SDK, and no analytics or crash-reporting service of our own.</li>
-<li>Progress and settings stay on your device. The game does not upload them to us.</li>
-<li>Future versions may add ads and/or in-app purchases; this policy will be updated before that.</li>
+<li>No account and no sign-in. We do not ask for your name, e-mail, phone number, contacts, photos, microphone or precise location.</li>
+<li>We do not sell your personal data.</li>
+<li>We run no game server and no analytics, Firebase or crash-reporting service of our own. The game uses Google AdMob for ads and Google Play Billing with RevenueCat for optional in-app purchases.</li>
+<li>Game progress, settings and local purchase status stay on your device; the game does not upload them to us.</li>
+<li>Where required by law, Google User Messaging Platform (UMP) asks for your ad consent before any ad request, with a non-personalised ads option; you can change your choice anytime in Settings &gt; Privacy.</li>
 </ul>
 <h2>2. Data stored on your device</h2>
-<p>Progress (for example wallet, jobs, farm and garage state) and settings (for example language, volume, controls, quality) are stored on your device as local files. We do not receive your progress or settings. Android backup of this data is turned off. It is removed when you uninstall the game or clear its storage.</p>
-<h2>3. Advertising</h2>
-<p>This build does <strong>not</strong> include Google AdMob or any other advertising SDK, and it does not show ads over the network. In-game "watch ad" controls, if visible, are wired to a local fake provider for development and do not contact an ad network.</p>
-<p>If a later release adds ads, we will update this policy (and any required consent flow) before that release ships.</p>
-<p>Note for players of the older Unity version of Road Farmer: that live build used Google Mobile Ads (AdMob). The Godot remake update described here does not currently ship that SDK.</p>
-<h2>4. In-app purchases</h2>
-<p>This build does <strong>not</strong> include Google Play Billing, RevenueCat, or any other purchase SDK. No real-money purchases are processed by the game. Local purchase UI, if present, uses a fake store backend with no network.</p>
-<p>If a later release adds in-app purchases, we will update this policy before that release ships. Payments would then be handled by the store; we would never receive your card or payment details.</p>
+<p>Progress (wallet, jobs, farm and garage state), settings (language, audio, controls, quality) and a local cache of owned non-consumable items stay on your device as local files. We do not receive these files. Android cloud backup is turned off, and local files are removed when you uninstall the game or clear its storage.</p>
+<h2>3. Advertising (Google AdMob)</h2>
+<p>The game shows optional rewarded videos ("watch an ad for a bonus") and occasional interstitial ads between jobs, served by Google AdMob. Interstitial ads stop permanently after any purchase; rewarded videos remain optional.</p>
+<p>Before any ad request, Google User Messaging Platform (UMP) shows a consent form where required (for example in the EEA and UK). You can choose personalised or non-personalised ads, and reopen your choice later under Settings &gt; Privacy.</p>
+<p>To serve, measure and secure ads under Google's policies, AdMob may process your advertising ID, device and app information, app interactions, diagnostics and IP address (used for approximate location). Ad requests are configured with maximum content rating G. You can reset or delete your advertising ID in your Android device settings.</p>
+<p>Note for returning players: the older Unity version of Road Farmer also used Google Mobile Ads (AdMob). This remake update continues to use AdMob with the UMP consent flow above.</p>
+<h2>4. In-app purchases (Google Play Billing &amp; RevenueCat)</h2>
+<p>Optional in-app purchases are billed by Google Play; we never receive your card or payment details. Purchases are verified and restored through Google Play Billing and RevenueCat. RevenueCat receives your purchase receipts, purchase history (products bought and transaction identifiers) and a random anonymous app user ID generated for the install. You can restore non-consumable purchases anytime using "Restore purchases" in the shop. This is not an account: no name or e-mail is collected.</p>
 <h2>5. Sharing</h2>
-<p>The game does not offer a share feature and does not upload clips or screenshots.</p>
+<p>The game has no share feature and does not upload clips or screenshots.</p>
 <h2>6. Permissions</h2>
 <p>The Android build may request:</p>
 <ul>
-<li>Internet and network state — declared in the export settings; this build's game code does not make its own HTTP requests to our servers or third-party analytics;</li>
-<li>Vibration — optional haptic feedback.</li>
+<li>Internet and network state — used by the AdMob and RevenueCat SDKs; the game's own code makes no network requests to our servers;</li>
+<li>Vibration — optional haptic feedback;</li>
+<li>Billing (<code>com.android.vending.BILLING</code>) — in-app purchases via Google Play;</li>
+<li>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>) — used by AdMob for advertising and fraud prevention.</li>
 </ul>
 <p>We do not request access to your camera, microphone, contacts, photos or precise location.</p>
-<h2>7. Why we process data, security and transfers</h2>
-<p>For this build, the personal data we process is essentially limited to what stays on your device to run the game. We do not operate a backend that receives your play data. If future ads or purchase services are added, data those providers handle will be described in an updated policy; those providers may process data in countries other than yours under their own policies.</p>
-<h2>8. Age</h2>
-<p>The game is meant for a general audience and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided data, contact us.</p>
+<h2>7. Processing, security and transfers</h2>
+<p>We do not sell personal data and we do not run a backend that collects your gameplay data. Google (AdMob, UMP, Google Play) and RevenueCat process data over encrypted connections under their own privacy policies and may process data outside your country in accordance with those policies.</p>
+<h2>8. Audience (13+)</h2>
+<p>Road Farmer is intended for a general audience aged 13 and older and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided personal data, please contact us.</p>
 <h2>9. Your rights and data deletion</h2>
-<p>Depending on where you live (for example under the GDPR or the Turkish Personal Data Protection Law, KVKK), you may ask to access, correct or delete your personal data, object to its processing, withdraw consent or complain to your data protection authority.</p>
-<p>Because this build keeps progress only on your device and does not run our own analytics or purchase accounts, uninstalling the game (or clearing its storage) deletes the data we control on that device. For other questions, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Road Farmer data deletion". Do not send payment card details.</p>
+<p>Depending on where you live (for example under the GDPR or the Turkish Personal Data Protection Law, KVKK), you may request access, correction or deletion of your personal data, object to processing, withdraw consent or lodge a complaint with your data protection authority.</p>
+<p>Because we run no accounts and store progress only on your device, uninstalling the game or clearing its storage removes all local data. To delete data linked to your anonymous app user ID at RevenueCat, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Road Farmer data deletion" and we will forward the request. You can reset or delete your advertising ID in your device settings. Please do not send payment card details.</p>
 <h2>10. Changes</h2>
-<p>If our data handling changes (including before ads or in-app purchases are added), we will update this page and the effective date.</p>
+<p>If our data handling changes, we will update this page and the effective date above.</p>
 <h2>11. Contact</h2>
 <p>ClickPlay Games · <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></p>
 <p>Policy URL: <a href="https://bgunduz55.github.io/clickplay-games-policies/roadfarmer/">https://bgunduz55.github.io/clickplay-games-policies/roadfarmer/</a></p>
