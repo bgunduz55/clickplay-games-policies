@@ -5,41 +5,66 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Olé Rush: Privacy Policy</h1>
-<p>Effective date: 2026-12-11</p>
-<p>ClickPlay Games ("we") publishes the Android game "Olé Rush" (package com.clickplaygames.olerush). This policy explains what data is handled when you play.</p>
+<p>Effective date: 24 December 2026</p>
+<p>ClickPlay Games ("we") publishes the mobile game "Olé Rush" for Android and iOS (package / bundle ID com.clickplaygames.olerush). This policy explains what data is handled when you play the game on Android or iOS. Where behaviour differs between platforms or versions, that is noted.</p>
 <h2>1. Summary</h2>
 <ul>
-<li>The game has no account and no sign-in. We do not ask for your name, e-mail, phone number, contacts, photos, microphone or precise location.</li>
-<li>We run no game server and use no analytics or crash-reporting service of our own.</li>
-<li>The game shows ads (Google AdMob) and offers in-app purchases (Google Play, managed with RevenueCat). These services process the data described below.</li>
+<li>The game has no account of its own. We do not ask for your real name, e-mail, phone number, contacts, photos, microphone or location.</li>
+<li>Weekly ranking, friend invites and cloud save are Android only at present. Ranking and invites are online features run by us; they use a random ID created by the game, and a nickname if you choose one. Ranking names and scores are public.</li>
+<li>The game shows ads (Google AdMob), can save your progress to your Google account on Android (Google Play Games Services) and, in versions that offer them, supports optional in-app purchases (Google Play or the Apple App Store, with RevenueCat).</li>
+<li>We use no analytics or crash-reporting service of our own.</li>
 </ul>
 <h2>2. Data stored on your device</h2>
-<p>Progress, settings and a copy of your purchase entitlements are stored on your device. We do not receive your progress or settings. Android backup of this data is turned off. It is removed when you uninstall the game or clear its storage.</p>
-<h2>3. Advertising (Google AdMob)</h2>
-<p>The game offers optional rewarded ads and shows some full-screen ads between runs. To deliver and measure ads and to prevent fraud, Google's advertising SDK collects and shares:</p>
+<p>Progress, settings, last-run replay data and local purchase entitlements are stored on your device. On Android, the game also stores a random ID for the online features, your ranking name, your invite code, a flag noting whether an invite was already used, and a score waiting to be sent; Android backup of this data is turned off. On iOS, the game also stores a local flag noting whether the tracking prompt has already been shown. Local data on the device is removed when you uninstall the game (or, on Android, clear its storage).</p>
+<h2>3. Weekly ranking (our server; Android only at present)</h2>
+<p>What is sent, and when:</p>
+<ul>
+<li><strong>Saving a name:</strong> the random ID and the name you typed. A score waiting on your device is then sent.</li>
+<li><strong>After a run, once you have a name:</strong> the random ID, your score, how long the run lasted and the game version, when the run qualifies. The game also asks for your rank.</li>
+<li><strong>Before you have chosen a name:</strong> in version 1.1.0, your best score is kept on your device, and on later launches the game sends the random ID, that score, the run length and the game version; without a name our server refuses the score and does not store it, keeping only a temporary request counter linked to a scrambled (hashed) form of the ID. From version 1.1.1 on, nothing with your random ID or score is sent to our server before you save a name; your best score stays on your device until you save a name.</li>
+<li><strong>Opening the ranking:</strong> the game downloads the public list (this sends no ID). If you have a name, it also sends the random ID to get your rank.</li>
+</ul>
+<p><strong>Who can see it:</strong> your name, score and rank are public. Every player can see them, and anyone who queries our server can too, including lists of earlier weeks. Please use a nickname, not your real name. Names are checked by an automatic filter. We can hide or rename entries; to report an offensive name, see section 11.</p>
+<h2>4. Invites and sharing (our server; Android only at present)</h2>
+<ul>
+<li><strong>Opening the invite screen:</strong> in version 1.1.0, the random ID is sent to get your invite code and to check for invite rewards. From version 1.1.1 on, nothing is sent to our server before you save a name.</li>
+<li><strong>Entering a friend's code:</strong> the random ID and that code are sent (from version 1.1.1 on, only once you have a name).</li>
+<li><strong>Installing from an invite link:</strong> the game reads the install information provided by Google Play. If it contains an invite code, version 1.1.0 sends the random ID and that code automatically, without asking and even if you have no name. From version 1.1.1 on, that code stays on your device and nothing is sent to our server until you save a name.</li>
+</ul>
+<p>Our server keeps your invite code, which code you used and whose it was, how you entered it, the time, and reward counts.</p>
+<p>Share buttons open your phone's share menu (or copy the text) with your score, a store link and your invite code. You choose whether and where to send it. We do not receive your contacts or messages.</p>
+<h2>5. Our server: storage, hosting, logs and retention</h2>
+<p>The data in sections 3 and 4 is sent encrypted (HTTPS) to our service, which runs on Cloudflare. Our database stores a scrambled (hashed) form of the random ID, not the ID itself. Our server software does not read or store IP addresses. Server logging records server errors only (no per-request logs), and Cloudflare keeps those error logs for at most 7 days. Cloudflare, as our hosting provider, necessarily processes your IP address to deliver requests, under its own terms: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a></p>
+<p>Ranking names, scores and invite records have no automatic expiry. We keep them until you leave the ranking (section 11), ask us to delete them, or we close the feature. Temporary request counters, used to limit abuse, are cleared from time to time.</p>
+<h2>6. Cloud save (Google Play Games Services; Android only at present)</h2>
+<p>When the game starts it tries to sign you in to Google Play Games. Google's service then handles your Play Games identity (gamer name, avatar) and collects analytics and diagnostic data for its own service. Your game save (progress, coins, unlocked items, badges and settings) is stored in your Google account when you choose "Save to cloud", and is updated automatically once a cloud save exists. We do not receive it. "Sign out" in the game applies until the game is restarted. You can manage or delete this data in your <a href="https://play.google.com/games/profile">Play Games profile</a> or <a href="https://myaccount.google.com">Google Account</a>.</p>
+<h2>7. Advertising (Google AdMob)</h2>
+<p>The game offers optional rewarded ads and shows some full-screen ads between runs. To deliver and measure ads and to prevent fraud, Google's advertising software collects and shares:</p>
 <ul>
 <li>your IP address, which may be used to estimate your general location;</li>
 <li>how you interact with the app and ads (for example app launches, taps, video views);</li>
 <li>diagnostic information (for example crash logs, launch time, hang rate, energy use);</li>
-<li>device identifiers, such as the Android advertising ID and app set ID.</li>
+<li>device identifiers, such as the Android advertising ID and app set ID, or on iOS the Identifier for Advertisers (IDFA, if you allow tracking) and app/vendor identifiers.</li>
 </ul>
-<p>Consent: where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland), a Google consent message is shown before ads are started. You can change your choice in the game's Settings where this option is required.</p>
-<p>Your controls: you can reset or delete your advertising ID, or limit personalised ads, in your Android settings.</p>
-<p>Any in-app purchase removes the full-screen ads between runs. Optional rewarded ads stay available if you choose to watch them.</p>
+<p>Consent and tracking: on iOS, the game shows Apple's App Tracking Transparency prompt asking whether it may use your device's advertising identifier (IDFA) for personalised ads; if you decline, ads are still shown without IDFA personalisation. On iOS, the app also declares Google's SKAdNetwork identifiers for ad attribution. On both Android and iOS, where the law requires it (for example in the European Economic Area, the United Kingdom and Switzerland), a Google consent message is shown; you can change your choice in the game's Settings where this option is offered. You can also reset or delete your advertising ID or limit personalised ads in your Android settings, or change tracking permission in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
 <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-<h2>4. In-app purchases (Google Play and RevenueCat)</h2>
-<p>Payments are handled by Google Play. We never receive your card or payment details. To deliver and restore purchases we use RevenueCat, which processes your purchase history (what was bought and when, and the store's transaction information) under a randomly generated app user identifier. It is used to provide your purchases and for purchase statistics. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
-<h2>5. Permissions</h2>
-<p>Internet and network state (ads and purchases), advertising ID and Android ad services (ads), wake lock and foreground service (used by the ads and system libraries to finish background work), billing (purchases, where purchases are enabled) and vibration (haptic feedback).</p>
-<h2>6. Why we process data, security and transfers</h2>
-<p>Data is processed to provide the game and your purchases, to show and measure ads, to understand purchase and ad performance, and to prevent fraud; where required, on the basis of your consent. Data sent by the advertising and purchase services is encrypted in transit. These providers may process data in countries other than yours. They keep it according to their own policies.</p>
-<h2>7. Age</h2>
+<h2>8. Purchases, reviews and app stores</h2>
+<p>Optional in-app purchases are offered on iOS and in some Android versions (Android version 1.1.0 does not offer them; earlier Android versions do and later versions may). When in-app purchases are offered, Google Play (on Android) or the Apple App Store / StoreKit (on iOS) handles payment (we never receive your payment card details), and RevenueCat processes purchase history (what you bought, when, and store transaction information) under a random anonymous app user ID to deliver and restore purchases and for purchase statistics. According to RevenueCat's documentation, approximate location (such as country or region) may also be derived from your IP address; precise location is not collected, and we do not send your name, e-mail or other personal attributes to RevenueCat. Even when you play a version without purchases, records from earlier versions may still be held. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
+<p>On Android, the game may ask Google Play to show its rating window. What you write there goes to Google and may be published on Google Play.</p>
+<h2>9. Permissions</h2>
+<p><strong>Android:</strong> internet and network state (ads and online features), advertising ID and Android ad services (ads), Google Play billing (in versions that offer in-app purchases), reading the Play install information (invites), wake lock and foreground service (used by the ads and system libraries for background work) and vibration (haptic feedback). <strong>iOS:</strong> optional App Tracking Transparency permission (for personalised ads via IDFA) and network access (ads and in-app purchases); the game does not request camera, microphone or photo library access.</p>
+<h2>10. Why we process data, transfers and age</h2>
+<p>Data is processed to run the game and its online features, to deliver and restore purchases and compile purchase statistics (in versions with purchases), to prevent cheating and abuse, to show and measure ads and, where required, on the basis of your consent. The providers named here may process data in countries other than yours.</p>
 <p>The game is meant for a general audience aged 13 and over and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided data, contact us.</p>
-<h2>8. Your rights and data deletion</h2>
+<h2>11. Deleting your data and your rights</h2>
+<p><strong>In the game (Android):</strong> Settings, "Leave the ranking". The button is shown only while you have a saved name. On our server (for all app versions), it deletes your ranking name, all your ranking scores across all weeks, and your own invite code, clears the links between you and other players in invite records, and removes your invite reward record if no reward was earned. On your device, it deletes your name, waiting score and saved rank; version 1.1.0 keeps your cached invite code on the device after leaving, whereas version 1.1.1 erases it.</p>
+<p><strong>What is kept or not deleted:</strong> on our server, kept only under the scrambled (hashed) ID so that invite rewards cannot be taken twice, are the marker that this device has already used an invite code (with the inviter, code, source and time cleared) and, if you earned an invite reward, your invite reward counter. Temporary abuse-limit counters are cleared later. On your device, the random ID and the local "invite used" flag remain (plus the cached invite code in version 1.1.0). Leaving also does not delete your cloud save (section 6), data held by Google for ads (section 7) or purchase records (section 8). If you keep playing after leaving, in version 1.1.0 section 3 ("Before you have chosen a name") applies again; from version 1.1.1 on, nothing is sent to our server until you save a new name.</p>
+<p><strong>By e-mail:</strong> if you cannot use the in-game button (for example, because you already uninstalled the game, or because you have no saved name—such as an invite code created without a name in version 1.1.0), write to <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Olé Rush data deletion" and your ranking name and/or invite code. These are how we find your records; without either we may not be able to tell which records are yours. For purchase records held by RevenueCat, include the Google Play order number (starts with "GPA.") on Android, or the Apple App Store order number / transaction ID on iOS. Do not send payment card details. Some records may have to be kept where the law requires it.</p>
+<p>Uninstalling the game removes the local data on your device, but not the data on our server, with Google, with Apple or with RevenueCat.</p>
+<p><strong>Reporting an offensive name:</strong> there is no report button in the game yet. To report an offensive ranking name, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the name and the week shown on the ranking.</p>
 <p>Depending on where you live (for example under the GDPR or the Turkish Personal Data Protection Law, KVKK), you may ask to access, correct or delete your personal data, object to its processing, withdraw consent or complain to your data protection authority.</p>
-<p>To request deletion of purchase data linked to you, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Olé Rush data deletion" and the Google Play order number from your receipt (starts with "GPA."), so that we can find the record. Do not send payment card details. Some records may have to be kept where the law requires it. Data on your device is deleted by uninstalling the game. For data Google holds for advertising, use the controls in section 3 and your Google account.</p>
-<h2>9. Changes</h2>
+<h2>12. Changes</h2>
 <p>If our data handling changes, we will update this page and the effective date.</p>
-<h2>10. Contact</h2>
+<h2>13. Contact</h2>
 <p>ClickPlay Games · <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></p>
 </body></html>
