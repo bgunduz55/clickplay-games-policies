@@ -5,12 +5,17 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Privacy Policy (English)</h1>
-<p><strong>Last updated:</strong> 22 November 2026</p>
+<p><strong>Last updated:</strong> 24 December 2026</p>
 <p>ClickPlay Games ("we") publishes the Android game "Ferguson 35" (package <code>com.bgunduz.ferguson</code>). This policy explains what data the game handles.</p>
 <h2>1. What we do not collect</h2>
-<p>We do not require an account or sign-in. We do not collect your name, email, phone number, contacts, photos, microphone audio, or precise location. We run no servers for the game, and the game has no crash-reporting service. It uses Google Firebase Analytics for basic usage statistics (section 3A).</p>
+<p>We do not require an account or sign-in. We do not collect your name, email, phone number, contacts, photos, microphone audio, or precise location. The invite feature uses our own server (section 2A). The game has no crash-reporting service. It uses Google Firebase Analytics for basic usage statistics (section 3A).</p>
 <h2>2. Data stored on your device</h2>
 <p>Your progress (levels, gold, upgrades, settings, purchase entitlements) is stored locally on your device. We do not receive it. It is deleted when you uninstall the game. Automatic cloud backup of this data is turned off. Notification settings are stored on the device too.</p>
+<h2>2A. Invites</h2>
+<p><strong>Invite a friend.</strong> The Android version has an invite feature that runs on ClickPlay’s own server (a Cloudflare Worker). The game creates a random ID (not a hardware or advertising ID), keeps it on your device and sends it with each request to our server. You get a short invite code. When a code is redeemed, the game sends the random ID, the code, and whether it was typed in or came from a Google Play install link (the Play install referrer is read on your device and only the invite code is sent). The random ID is sent to our server every time the game starts, without you tapping anything, to check for invite rewards.</p>
+<p><strong>Our server: what is kept.</strong> These requests do not include your e-mail, hardware ID, advertising ID, contacts or location. The connection uses HTTPS. The server stores only a hashed form of the random ID. Cloudflare processes requests, including your IP address, as our service provider; our code does not store your IP address. Request (invocation) logs are off; only error logs are written, and Cloudflare keeps them for at most 7 days. Server records are kept until you delete them or ask us to.</p>
+<p><strong>Deleting your server data.</strong> There is no in-game button for this. E-mail <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> with the subject “Ferguson 35 data deletion” and your invite code (shown on the invite screen). If you have no code, tell us roughly when you installed the game and we will do what we can. A record under the hashed ID stays (that you already used a code, and invite reward counters) so that rewards cannot be claimed twice. We also keep a rate-limit counter: the number of requests in a one-minute or one-hour window, under the game and hashed ID. Old counters are removed by an automatic cleanup that runs now and then when our server receives requests, normally once they are a few hours old.</p>
+<p>Uninstalling the game does not delete the records on our server.</p>
 <h2>3. Advertising (Google AdMob)</h2>
 <p>The game shows ads through Google AdMob (Google Mobile Ads SDK). To serve and measure ads, Google and its partners may collect and use your device's advertising ID, approximate location (derived from your IP address), ad interaction data, and diagnostic information. This is governed by Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
 <ul>
@@ -26,13 +31,13 @@
 <h2>4. In-app purchases (Google Play Billing)</h2>
 <p>Purchases are processed by Google Play. We do not receive your payment details. The game checks your purchase status through Google Play and stores the resulting entitlement locally. Google's terms and privacy policy apply to payments.</p>
 <h2>5. Sharing</h2>
-<p>We do not sell personal data. Data is shared only with Google as described in sections 3, 3A and 4.</p>
+<p>We do not sell personal data. Data is shared only with Google as described in sections 3, 3A and 4; Cloudflare processes invite data as our service provider (section 2A).</p>
 <h2>6. Retention and deletion</h2>
-<p>We hold no personal data on our own systems; analytics data is processed by Google (Firebase) on our behalf. Local data is removed by uninstalling the game. For data held by Google (advertising, analytics, Play), use your Google Account controls: <a href="https://myaccount.google.com/">https://myaccount.google.com/</a>.</p>
+<p>Apart from the invite records in section 2A, we hold no personal data on our own systems; analytics data is processed by Google (Firebase) on our behalf. Local data is removed by uninstalling the game. For data held by Google (advertising, analytics, Play), use your Google Account controls: <a href="https://myaccount.google.com/">https://myaccount.google.com/</a>.</p>
 <h2>7. Security</h2>
 <p>Network communication of the ad, analytics and billing SDKs uses encrypted connections.</p>
 <h2>8. Your rights</h2>
-<p>Depending on where you live (for example GDPR, UK GDPR, CCPA) you may have rights to access, delete or restrict data. Because we hold no personal data about you, requests mostly concern Google; contact us at <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> and we will point you to the right channel.</p>
+<p>Depending on where you live (for example GDPR, UK GDPR, CCPA) you may have rights to access, delete or restrict data. For invite records see section 2A; other requests mostly concern Google; contact us at <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> and we will point you to the right channel.</p>
 <h2>9. Changes</h2>
 <p>If we change data handling in a later version, we will update this policy and the Play Data safety section before release.</p>
 <h2>10. Contact</h2>

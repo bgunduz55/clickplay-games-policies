@@ -4,11 +4,11 @@
 <style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.55;color:#222}h1,h2{line-height:1.2}</style></head>
 <body><p><a href="./">English</a></p>
 <h1>Slice Pop - Gizlilik Politikası</h1>
-<p>Son güncelleme: 2026-11-27</p>
+<p>Son güncelleme: 2026-12-24</p>
 <p>Slice Pop ("uygulama"), ClickPlay Games ("biz") tarafından yayımlanır. İletişim: clickplaygames1@gmail.com</p>
 
 <h2>Özet</h2>
-<p>Uygulamada hesap yoktur; adınızı, e-postanızı, telefonunuzu veya kesin konumunuzu istemez. İlerlemeniz, cüzdanınız ve ayarlarınız yalnızca cihazınızda saklanır. Uygulama reklam gösterir (Google AdMob) ve isteğe bağlı uygulama içi satın alma sunar (RevenueCat üzerinden Google Play Faturalandırma).</p>
+<p>Uygulamada hesap yoktur; e-postanızı, telefonunuzu veya kesin konumunuzu istemez. İstediği tek ad, isteğe bağlı sıralama adıdır. İlerlemeniz, cüzdanınız ve ayarlarınız cihazınızda saklanır; sunucumuza yalnızca aşağıda anlatılan sıralama ve davet verileri gönderilir. Uygulama reklam gösterir (Google AdMob) ve isteğe bağlı uygulama içi satın alma sunar (RevenueCat üzerinden Google Play Faturalandırma).</p>
 
 <h2>Üçüncü taraf hizmetlerin işlediği veriler</h2>
 <ul>
@@ -18,8 +18,16 @@
 </ul>
 <p>Uygulama şu an kendi analitik veya çökme raporlarını hiçbir sunucuya göndermez. Ayarlar'da isteğe bağlı bir analitik anahtarı vardır ve varsayılan olarak kapalıdır; bu sürümde hiçbir veri iletmez.</p>
 
+<h2>Çevrimiçi sıralama ve davet</h2>
+<p><strong>Haftalık sıralama.</strong> Android sürümünde, ClickPlay’in kendi sunucusunda (bir Cloudflare Worker) çalışan haftalık çevrimiçi sıralama vardır. Oyun rastgele bir kimlik (donanım ya da reklam kimliği değildir) üretir, cihazında saklar ve sunucumuza giden her istekle gönderir. Bir ad seçersen bu ad gönderilir ve sıran ve skorunla birlikte herkese açık gösterilir; bu yüzden gerçek adını kullanma. Skorun, tur süresi ve oyun sürümüyle birlikte gönderilir. Henüz ad seçmeden de skor gönderilebilir; bu durumda sunucu skoru saklamaz, yalnızca geçici bir istek sınırı sayacı tutar.</p>
+<p><strong>Ad bildir.</strong> Sıralamadaki bir ad rahatsız ediciyse, başka birini taklit ediyorsa ya da kişisel veri gösteriyorsa <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine yaz. Bildirilen adları gizleriz.</p>
+<p><strong>Arkadaşını davet et.</strong> Sana kısa bir davet kodu verilir. Bir kod kullanıldığında oyun rastgele kimliği, kodu ve kodun elle mi girildiğini yoksa bir Google Play yükleme bağlantısından mı geldiğini gönderir (Play yükleme yönlendiricisi cihazında okunur, yalnızca davet kodu gönderilir). Rastgele kimlik, davet ödüllerini kontrol etmek için, hiçbir şeye dokunmasan da oyun her açıldığında sunucumuza gönderilir.</p>
+<p><strong>Sunucumuz: neler saklanır.</strong> Bu isteklerde e-postan, donanım kimliğin, reklam kimliğin, rehberin ya da konumun yer almaz. Bağlantı HTTPS kullanır. Sunucu rastgele kimliğin yalnızca özetlenmiş (hash) halini saklar. Cloudflare, IP adresin dahil istekleri hizmet sağlayıcımız olarak işler; bizim kodumuz IP adresini saklamaz. İstek (çağrı) günlükleri kapalıdır; yalnızca hata günlükleri yazılır ve Cloudflare bunları en çok 7 gün tutar. Sunucu kayıtları sen silene ya da silmemizi isteyene kadar saklanır.</p>
+<p><strong>Sunucudaki verini silme.</strong> Bir sıralama adı kaydettiysen: Ayarlar → “Sıralamadan çık” adını, skorlarını ve davet kodunu sunucumuzdan siler. Ödüller iki kez alınamasın diye özetlenmiş kimlik altında bir kayıt kalır (daha önce bir kod kullandığın ve davet ödülü sayaçları).</p>
+<p>Aksi halde <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine “Slice Pop veri silme” konulu bir e-posta gönder ve davet kodunu (davet ekranında görünür) ya da sıralama adını ekle. İkisi de yoksa oyunu yaklaşık ne zaman yüklediğini söyle; elimizden geleni yaparız.</p>
+<p>Oyunu kaldırmak sunucumuzdaki kayıtları silmez.</p>
 <h2>İzinler</h2>
-<p>İnternet erişimi (reklam ve satın alma), titreşim (dokunsal geri bildirim), reklam kimliği (reklam), faturalandırma (satın alma). Uygulama konum, kamera, mikrofon, rehber veya depolama izni kullanmaz.</p>
+<p>İnternet erişimi (reklam, satın alma, sıralama ve davet), titreşim (dokunsal geri bildirim), reklam kimliği (reklam), faturalandırma (satın alma). Uygulama konum, kamera, mikrofon, rehber veya depolama izni kullanmaz.</p>
 
 <h2>Çocuklar</h2>
 <p>Uygulama genel kitleye yönelik bir oyundur; 13 yaş altı çocuklara yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız.</p>

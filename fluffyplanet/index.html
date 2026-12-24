@@ -5,16 +5,21 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Fluffy Planet: Privacy Policy</h1>
-<p>Effective date: 2026-12-05</p>
+<p>Effective date: 2026-12-24</p>
 <p>ClickPlay Games ("we") publishes the Android game "Fluffy Planet" (package com.clickplay.fluffyplanet). This policy explains what data is handled when you play.</p>
 <h2>1. Summary</h2>
 <ul>
 <li>The game has no account and no sign-in. We do not ask for your name, e-mail, phone number, contacts, photos, microphone or precise location.</li>
-<li>We run no game server and use no analytics or crash-reporting service of our own.</li>
+<li>We use no analytics or crash-reporting service of our own. The invites use our own server (section 2a).</li>
 <li>The game shows ads (Google AdMob) and offers in-app purchases (Google Play, managed with RevenueCat). These services process the data described below.</li>
 </ul>
 <h2>2. Data stored on your device</h2>
 <p>Progress, settings and a copy of your purchase entitlements are stored on your device. We do not receive your progress or settings. Android backup of this data is turned off. It is removed when you uninstall the game or clear its storage.</p>
+<h2>2a. Invites</h2>
+<p><strong>Invite a friend.</strong> The Android version has an invite feature that runs on ClickPlay’s own server (a Cloudflare Worker). The game creates a random ID (not a hardware or advertising ID), keeps it on your device and sends it with each request to our server. You get a short invite code. When a code is redeemed, the game sends the random ID, the code, and whether it was typed in or came from a Google Play install link (the Play install referrer is read on your device and only the invite code is sent). The random ID is sent to our server every time the game starts, without you tapping anything, to check for invite rewards.</p>
+<p><strong>Our server: what is kept.</strong> These requests do not include your e-mail, hardware ID, advertising ID, contacts or location. The connection uses HTTPS. The server stores only a hashed form of the random ID. Cloudflare processes requests, including your IP address, as our service provider; our code does not store your IP address. Request (invocation) logs are off; only error logs are written, and Cloudflare keeps them for at most 7 days. Server records are kept until you delete them or ask us to.</p>
+<p><strong>Deleting your server data.</strong> There is no in-game button for this. E-mail <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> with the subject “Fluffy Planet data deletion” and your invite code (shown on the invite screen). If you have no code, tell us roughly when you installed the game and we will do what we can. A record under the hashed ID stays (that you already used a code, and invite reward counters) so that rewards cannot be claimed twice. We also keep a rate-limit counter: the number of requests in a one-minute or one-hour window, under the game and hashed ID. Old counters are removed by an automatic cleanup that runs now and then when our server receives requests, normally once they are a few hours old.</p>
+<p>Uninstalling the game does not delete the records on our server.</p>
 <h2>3. Advertising (Google AdMob)</h2>
 <p>The game offers optional rewarded ads and shows some full-screen ads between levels. To deliver and measure ads and to prevent fraud, Google's advertising SDK collects and shares:</p>
 <ul>
@@ -32,7 +37,7 @@
 <h2>5. Sharing clips</h2>
 <p>If you choose to share a clip or picture of your play, it is created on your device and handed to the app you pick in the Android share menu. We do not upload or receive it. The app you choose handles it under its own policy.</p>
 <h2>6. Permissions</h2>
-<p>Internet and network state (ads and purchases), advertising ID and Android ad services (ads), billing (purchases) and vibration (haptic feedback).</p>
+<p>Internet and network state (ads, purchases, invites), advertising ID and Android ad services (ads), billing (purchases) and vibration (haptic feedback).</p>
 <h2>7. Why we process data, security and transfers</h2>
 <p>Data is processed to provide the game and your purchases, to show and measure ads, to understand purchase and ad performance, and to prevent fraud; where required, on the basis of your consent. Data sent by the advertising and purchase services is encrypted in transit. These providers may process data in countries other than yours. They keep it according to their own policies.</p>
 <h2>8. Age</h2>

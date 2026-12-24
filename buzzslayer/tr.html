@@ -5,7 +5,7 @@
 </head><body>
 <p><a href="index.html">English</a></p>
 <h1>Buzz Slayer: Gizlilik Politikası</h1>
-<p>Son güncelleme: 2026-11-27</p>
+<p>Son güncelleme: 2026-12-24</p>
 <p>Yayıncı ve veri sorumlusu: ClickPlay Games (&quot;biz&quot;)</p>
 <p>İletişim: <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></p>
 <p>Buzz Slayer (Android, paket adı com.clickplay.buzzslayer), böcekleri farklı aletlerle ezdiğin bir hafif oyundur. Bu politika, oynarken, reklam izlerken ve isteğe bağlı ögeleri satın alırken bilgilerine ne olduğunu anlatır.</p>
@@ -20,6 +20,11 @@
 </ul>
 <h2>2. Cihazında kalanlar</h2>
 <p>İlerlemen (bölümler, açılan aletler, oyun içi para, ayarlar, dil) telefonundaki dosyalarda tutulur. Biz göremeyiz, tarafımızdan sunucuya yüklenmez. Oyunu kaldırdığında ya da verilerini temizlediğinde silinir.</p>
+<h2>2a. Davet</h2>
+<p><strong>Arkadaşını davet et.</strong> Android sürümünde, ClickPlay’in kendi sunucusunda (bir Cloudflare Worker) çalışan bir davet özelliği vardır. Oyun rastgele bir kimlik (donanım ya da reklam kimliği değildir) üretir, cihazında saklar ve sunucumuza giden her istekle gönderir. Sana kısa bir davet kodu verilir. Bir kod kullanıldığında oyun rastgele kimliği, kodu ve kodun elle mi girildiğini yoksa bir Google Play yükleme bağlantısından mı geldiğini gönderir (Play yükleme yönlendiricisi cihazında okunur, yalnızca davet kodu gönderilir). Rastgele kimlik, davet ödüllerini kontrol etmek için, hiçbir şeye dokunmasan da oyun her açıldığında sunucumuza gönderilir.</p>
+<p><strong>Sunucumuz: neler saklanır.</strong> Bu isteklerde e-postan, donanım kimliğin, reklam kimliğin, rehberin ya da konumun yer almaz. Bağlantı HTTPS kullanır. Sunucu rastgele kimliğin yalnızca özetlenmiş (hash) halini saklar. Cloudflare, IP adresin dahil istekleri hizmet sağlayıcımız olarak işler; bizim kodumuz IP adresini saklamaz. İstek (çağrı) günlükleri kapalıdır; yalnızca hata günlükleri yazılır ve Cloudflare bunları en çok 7 gün tutar. Sunucu kayıtları sen silene ya da silmemizi isteyene kadar saklanır.</p>
+<p><strong>Sunucudaki verini silme.</strong> Bunun için oyun içinde bir düğme yoktur. <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine “Buzz Slayer veri silme” konulu bir e-posta gönder ve davet kodunu (davet ekranında görünür) ekle. Kodun yoksa oyunu yaklaşık ne zaman yüklediğini söyle; elimizden geleni yaparız. Ödüller iki kez alınamasın diye özetlenmiş kimlik altında bir kayıt kalır (daha önce bir kod kullandığın ve davet ödülü sayaçları). Ayrıca bir istek sınırı sayacı tutarız: oyun ve özetlenmiş kimlik altında, bir dakikalık veya bir saatlik zaman dilimindeki istek sayısı. Eski sayaçlar, sunucumuz istek aldıkça ara sıra çalışan otomatik bir temizlikle, normalde birkaç saatlik olduklarında silinir.</p>
+<p>Oyunu kaldırmak sunucumuzdaki kayıtları silmez.</p>
 <h2>3. Satın alımlar (Google Play Billing ve RevenueCat)</h2>
 <p>İsteğe bağlı satın alımlar: reklamları kaldırma, aletler, görünüm setleri, başlangıç paketi, sezon geçişi ve elmas paketleri.</p>
 <ul>
@@ -42,11 +47,11 @@
 <li>Daha fazla bilgi: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> .</li>
 </ul>
 <h2>6. İzinler</h2>
-<p>Uygulama şunları kullanır: internet erişimi ve ağ durumu (reklam, analiz, çökme raporu ve satın alma için), Google Play faturalandırması (satın alma için), reklam kimliği (AD_ID, reklam göstermek için, bkz. 4) ve titreşim (dokunsal geri bildirim; oyun ayarlarından ya da Android&#x27;den kapatabilirsin). Konumunu, rehberini, kamerayı, mikrofonu, fotoğrafları ya da dosyaları kullanmaz.</p>
+<p>Uygulama şunları kullanır: internet erişimi ve ağ durumu (reklam, analiz, çökme raporu, satın alma ve davet için), Google Play faturalandırması (satın alma için), reklam kimliği (AD_ID, reklam göstermek için, bkz. 4) ve titreşim (dokunsal geri bildirim; oyun ayarlarından ya da Android&#x27;den kapatabilirsin). Konumunu, rehberini, kamerayı, mikrofonu, fotoğrafları ya da dosyaları kullanmaz.</p>
 <h2>7. Çocuklar</h2>
 <p>Buzz Slayer 13 yaş ve üzerindeki kişiler içindir; 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun oyunu kullandığını ya da satın alım yaptığını, ya da çocuğa ait veri tuttuğumuzu düşünüyorsan yukarıdaki adresten bize yaz; sileriz.</p>
 <h2>8. Seçeneklerin ve haklarının</h2>
-<p>Oyunu kaldırarak tüm veri kullanımını durdurabilirsin; telefondaki oyun verisini silmek yerel ilerlemeni siler. Android&#x27;den reklam kimliğini sıfırlayabilir, oyun ayarlarından reklam onayını değiştirebilirsin.</p>
+<p>Oyunu kaldırmak yeni veri toplanmasını durdurur; sunucumuzdaki kayıtlar silinene kadar kalır (bkz. bölüm 2a). Telefondaki oyun verisini silmek yerel ilerlemeni siler. Android&#x27;den reklam kimliğini sıfırlayabilir, oyun ayarlarından reklam onayını değiştirebilirsin.</p>
 <p>Hakkında tuttuğumuz verilerin silinmesini ya da sana gösterilmesini <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine yazarak isteyebilirsin. Kimliklerinle ilişkili kayıtların silinmesini RevenueCat ve Firebase&#x27;ten de isteriz. Seni yalnızca rastgele kimliklerle tanıdığımız için kayıtlarını bulabilmek amacıyla RevenueCat uygulama kullanıcı kimliğini, Firebase kurulum kimliğini ya da Google Play sipariş numaranı isteyebiliriz. Satın alımlar Google hesabın altında Google Play&#x27;de de kayıtlıdır; bunları Google üzerinden yönet.</p>
 <p>Yaşadığın yere göre, özellikle AB/Birleşik Krallık GDPR&#x27;ı ve Türkiye&#x27;de 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında şu haklara sahipsin: verilerine erişme (bilgi edinme), düzeltilmesini isteme, silinmesini isteme, işlenmesine itiraz etme ve veri koruma kurumuna şikâyet etme (Türkiye&#x27;de Kişisel Verileri Koruma Kurumu; AB/Birleşik Krallık&#x27;ta ülkendeki yetkili kurum).</p>
 <p>Hukuki dayanaklar: satın alma verilerini satın aldığını sağlamak (sözleşmenin ifası) ve yasal yükümlülükleri yerine getirmek için işleriz; reklam ve analiz verileri, yasanın gerektirdiği yerlerde onayına dayanarak işlenir; çökme tanılamaları, oyunu kararlı ve güvenli tutmaya yönelik meşru menfaatimize dayanır. Google ve RevenueCat verileri kendi güvenceleri kapsamında Amerika Birleşik Devletleri&#x27;nde ve başka ülkelerde işleyebilir.</p>

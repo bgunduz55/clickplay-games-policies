@@ -5,12 +5,17 @@
 </head><body>
 <p><a href="./">English</a></p>
 <h1>Gizlilik Politikası (Türkçe)</h1>
-<p><strong>Son güncelleme:</strong> 22 Kasım 2026</p>
+<p><strong>Son güncelleme:</strong> 24 Aralık 2026</p>
 <p>ClickPlay Games ("biz"), "Ferguson 35" Android oyununu (paket <code>com.bgunduz.ferguson</code>) yayımlar. Bu politika oyunun hangi verileri işlediğini açıklar.</p>
 <h2>1. Toplamadıklarımız</h2>
-<p>Hesap veya giriş gerekmez. Adını, e-postanı, telefonunu, rehberini, fotoğraflarını, mikrofon sesini veya hassas konumunu toplamayız. Oyun için sunucu işletmeyiz; oyunda çökme raporlama servisi yoktur. Temel kullanım istatistikleri için Google Firebase Analytics kullanılır (bölüm 3A).</p>
+<p>Hesap veya giriş gerekmez. Adını, e-postanı, telefonunu, rehberini, fotoğraflarını, mikrofon sesini veya hassas konumunu toplamayız. Davet özelliği kendi sunucumuzu kullanır (bölüm 2A). Oyunda çökme raporlama servisi yoktur. Temel kullanım istatistikleri için Google Firebase Analytics kullanılır (bölüm 3A).</p>
 <h2>2. Cihazında saklanan veriler</h2>
 <p>İlerlemen (bölümler, altın, geliştirmeler, ayarlar, satın alma hakları) yalnız cihazında saklanır; bize ulaşmaz. Oyunu kaldırınca silinir. Bu verinin otomatik bulut yedeği kapalıdır. Bildirim ayarların da cihazında saklanır.</p>
+<h2>2A. Davet</h2>
+<p><strong>Arkadaşını davet et.</strong> Android sürümünde, ClickPlay’in kendi sunucusunda (bir Cloudflare Worker) çalışan bir davet özelliği vardır. Oyun rastgele bir kimlik (donanım ya da reklam kimliği değildir) üretir, cihazında saklar ve sunucumuza giden her istekle gönderir. Sana kısa bir davet kodu verilir. Bir kod kullanıldığında oyun rastgele kimliği, kodu ve kodun elle mi girildiğini yoksa bir Google Play yükleme bağlantısından mı geldiğini gönderir (Play yükleme yönlendiricisi cihazında okunur, yalnızca davet kodu gönderilir). Rastgele kimlik, davet ödüllerini kontrol etmek için, hiçbir şeye dokunmasan da oyun her açıldığında sunucumuza gönderilir.</p>
+<p><strong>Sunucumuz: neler saklanır.</strong> Bu isteklerde e-postan, donanım kimliğin, reklam kimliğin, rehberin ya da konumun yer almaz. Bağlantı HTTPS kullanır. Sunucu rastgele kimliğin yalnızca özetlenmiş (hash) halini saklar. Cloudflare, IP adresin dahil istekleri hizmet sağlayıcımız olarak işler; bizim kodumuz IP adresini saklamaz. İstek (çağrı) günlükleri kapalıdır; yalnızca hata günlükleri yazılır ve Cloudflare bunları en çok 7 gün tutar. Sunucu kayıtları sen silene ya da silmemizi isteyene kadar saklanır.</p>
+<p><strong>Sunucudaki verini silme.</strong> Bunun için oyun içinde bir düğme yoktur. <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine “Ferguson 35 veri silme” konulu bir e-posta gönder ve davet kodunu (davet ekranında görünür) ekle. Kodun yoksa oyunu yaklaşık ne zaman yüklediğini söyle; elimizden geleni yaparız. Ödüller iki kez alınamasın diye özetlenmiş kimlik altında bir kayıt kalır (daha önce bir kod kullandığın ve davet ödülü sayaçları). Ayrıca bir istek sınırı sayacı tutarız: oyun ve özetlenmiş kimlik altında, bir dakikalık veya bir saatlik zaman dilimindeki istek sayısı. Eski sayaçlar, sunucumuz istek aldıkça ara sıra çalışan otomatik bir temizlikle, normalde birkaç saatlik olduklarında silinir.</p>
+<p>Oyunu kaldırmak sunucumuzdaki kayıtları silmez.</p>
 <h2>3. Reklamlar (Google AdMob)</h2>
 <p>Oyun reklamları Google AdMob (Google Mobile Ads SDK) ile gösterir. Reklam sunmak ve ölçmek için Google ve ortakları cihazının reklam kimliğini, yaklaşık konumunu (IP adresinden türetilir), reklam etkileşimi verilerini ve tanılama bilgilerini toplayıp kullanabilir. Bu işleme Google'ın politikasına tabidir: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> ve <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
 <ul>
@@ -26,13 +31,13 @@
 <h2>4. Uygulama içi satın almalar (Google Play Faturalandırma)</h2>
 <p>Satın almaları Google Play işler; ödeme bilgilerin bize ulaşmaz. Oyun satın alma durumunu Google Play üzerinden kontrol eder ve sonucu (hak) yerelde saklar. Ödemelerde Google'ın şartları ve gizlilik politikası geçerlidir.</p>
 <h2>5. Paylaşım</h2>
-<p>Kişisel veri satmayız. Veri yalnız 3, 3A ve 4. bölümlerdeki gibi Google ile paylaşılır.</p>
+<p>Kişisel veri satmayız. Veri yalnız 3, 3A ve 4. bölümlerdeki gibi Google ile paylaşılır; Cloudflare davet verilerini hizmet sağlayıcımız olarak işler (bölüm 2A).</p>
 <h2>6. Saklama ve silme</h2>
-<p>Kendi sistemlerimizde kişisel veri tutmayız; analitik verisi bizim adımıza Google (Firebase) tarafından işlenir. Yerel veri, oyunu kaldırarak silinir. Google'ın tuttuğu veriler (reklam, analitik, Play) için Google Hesabı kontrollerini kullan: <a href="https://myaccount.google.com/">https://myaccount.google.com/</a>.</p>
+<p>Bölüm 2A’daki davet kayıtları dışında kendi sistemlerimizde kişisel veri tutmayız; analitik verisi bizim adımıza Google (Firebase) tarafından işlenir. Yerel veri, oyunu kaldırarak silinir. Google'ın tuttuğu veriler (reklam, analitik, Play) için Google Hesabı kontrollerini kullan: <a href="https://myaccount.google.com/">https://myaccount.google.com/</a>.</p>
 <h2>7. Güvenlik</h2>
 <p>Reklam, analitik ve faturalandırma SDK'larının ağ iletişimi şifreli bağlantı kullanır.</p>
 <h2>8. Haklarının kullanımı</h2>
-<p>Bulunduğun yere göre (GDPR, UK GDPR, KVKK, CCPA vb.) erişim, silme veya kısıtlama haklarına sahip olabilirsin. Hakkında kişisel veri tutmadığımızdan talepler çoğunlukla Google'ı ilgilendirir; <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine yaz, doğru kanala yönlendirelim.</p>
+<p>Bulunduğun yere göre (GDPR, UK GDPR, KVKK, CCPA vb.) erişim, silme veya kısıtlama haklarına sahip olabilirsin. Davet kayıtları için bölüm 2A’ya bak; diğer talepler çoğunlukla Google'ı ilgilendirir; <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine yaz, doğru kanala yönlendirelim.</p>
 <h2>9. Değişiklikler</h2>
 <p>Sonraki sürümlerde veri işleme değişirse yayından önce bu politika ve Play Data safety bölümü güncellenir.</p>
 <h2>10. İletişim</h2>

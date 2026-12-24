@@ -5,16 +5,21 @@
 </head><body>
 <p><a href="index.html">English</a></p>
 <h1>Fluffy Planet: Gizlilik Politikası</h1>
-<p>Yürürlük tarihi: 2026-12-05</p>
+<p>Yürürlük tarihi: 2026-12-24</p>
 <p>ClickPlay Games ("biz"), "Fluffy Planet" adlı Android oyununu (paket adı com.clickplay.fluffyplanet) yayımlar. Bu politika, oyunu oynarken hangi verilerin işlendiğini açıklar.</p>
 <h2>1. Özet</h2>
 <ul>
 <li>Oyunda hesap ve oturum açma yoktur. Adını, e-postanı, telefon numaranı, kişilerini, fotoğraflarını, mikrofonunu veya kesin konumunu istemeyiz.</li>
-<li>Oyun sunucumuz yoktur; kendimize ait bir analitik veya çökme raporlama servisi kullanmayız.</li>
+<li>Kendimize ait bir analitik veya çökme raporlama servisi kullanmayız. Davet özelliği kendi sunucumuzu kullanır (bölüm 2a).</li>
 <li>Oyunda reklam gösterilir (Google AdMob) ve uygulama içi satın alma sunulur (Google Play; yönetimi RevenueCat ile). Bu hizmetler aşağıda anlatılan verileri işler.</li>
 </ul>
 <h2>2. Cihazında saklanan veriler</h2>
 <p>İlerlemen, ayarların ve satın alma haklarının bir kopyası cihazında saklanır. İlerleme ve ayarların bize gönderilmez. Bu verilerin Android yedeklemesi kapalıdır. Oyunu kaldırdığında veya uygulama verilerini temizlediğinde silinir.</p>
+<h2>2a. Davet</h2>
+<p><strong>Arkadaşını davet et.</strong> Android sürümünde, ClickPlay’in kendi sunucusunda (bir Cloudflare Worker) çalışan bir davet özelliği vardır. Oyun rastgele bir kimlik (donanım ya da reklam kimliği değildir) üretir, cihazında saklar ve sunucumuza giden her istekle gönderir. Sana kısa bir davet kodu verilir. Bir kod kullanıldığında oyun rastgele kimliği, kodu ve kodun elle mi girildiğini yoksa bir Google Play yükleme bağlantısından mı geldiğini gönderir (Play yükleme yönlendiricisi cihazında okunur, yalnızca davet kodu gönderilir). Rastgele kimlik, davet ödüllerini kontrol etmek için, hiçbir şeye dokunmasan da oyun her açıldığında sunucumuza gönderilir.</p>
+<p><strong>Sunucumuz: neler saklanır.</strong> Bu isteklerde e-postan, donanım kimliğin, reklam kimliğin, rehberin ya da konumun yer almaz. Bağlantı HTTPS kullanır. Sunucu rastgele kimliğin yalnızca özetlenmiş (hash) halini saklar. Cloudflare, IP adresin dahil istekleri hizmet sağlayıcımız olarak işler; bizim kodumuz IP adresini saklamaz. İstek (çağrı) günlükleri kapalıdır; yalnızca hata günlükleri yazılır ve Cloudflare bunları en çok 7 gün tutar. Sunucu kayıtları sen silene ya da silmemizi isteyene kadar saklanır.</p>
+<p><strong>Sunucudaki verini silme.</strong> Bunun için oyun içinde bir düğme yoktur. <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> adresine “Fluffy Planet veri silme” konulu bir e-posta gönder ve davet kodunu (davet ekranında görünür) ekle. Kodun yoksa oyunu yaklaşık ne zaman yüklediğini söyle; elimizden geleni yaparız. Ödüller iki kez alınamasın diye özetlenmiş kimlik altında bir kayıt kalır (daha önce bir kod kullandığın ve davet ödülü sayaçları). Ayrıca bir istek sınırı sayacı tutarız: oyun ve özetlenmiş kimlik altında, bir dakikalık veya bir saatlik zaman dilimindeki istek sayısı. Eski sayaçlar, sunucumuz istek aldıkça ara sıra çalışan otomatik bir temizlikle, normalde birkaç saatlik olduklarında silinir.</p>
+<p>Oyunu kaldırmak sunucumuzdaki kayıtları silmez.</p>
 <h2>3. Reklamlar (Google AdMob)</h2>
 <p>Oyunda isteğe bağlı ödüllü reklamlar sunulur ve bölümler arasında zaman zaman tam ekran reklam gösterilir. Reklam göstermek, ölçmek ve sahteciliği önlemek için Google'ın reklam SDK'sı şunları toplar ve paylaşır:</p>
 <ul>
@@ -32,7 +37,7 @@
 <h2>5. Video ve görüntü paylaşımı</h2>
 <p>Oyunundan bir video veya görüntü paylaşmayı seçersen dosya cihazında oluşturulur ve Android paylaşım menüsünde seçtiğin uygulamaya verilir. Biz bu dosyayı yüklemeyiz ve almayız. Seçtiğin uygulama onu kendi politikasına göre işler.</p>
 <h2>6. İzinler</h2>
-<p>İnternet ve ağ durumu (reklam ve satın alma), reklam kimliği ve Android reklam hizmetleri (reklam), faturalandırma (satın alma) ve titreşim (dokunsal geri bildirim).</p>
+<p>İnternet ve ağ durumu (reklam, satın alma, davet), reklam kimliği ve Android reklam hizmetleri (reklam), faturalandırma (satın alma) ve titreşim (dokunsal geri bildirim).</p>
 <h2>7. İşleme amacı, güvenlik ve aktarım</h2>
 <p>Veriler; oyunu ve satın aldıklarını sunmak, reklam göstermek ve ölçmek, satın alma ve reklam performansını anlamak ve sahteciliği önlemek için, gereken yerlerde onayına dayanarak işlenir. Reklam ve satın alma hizmetlerinin gönderdiği veriler aktarım sırasında şifrelenir. Bu sağlayıcılar verileri bulunduğun ülke dışında işleyebilir ve kendi politikalarına göre saklar.</p>
 <h2>8. Yaş</h2>

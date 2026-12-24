@@ -5,7 +5,7 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Buzz Slayer: Privacy Policy</h1>
-<p>Last updated: 2026-11-27</p>
+<p>Last updated: 2026-12-24</p>
 <p>Publisher and controller: ClickPlay Games (&quot;we&quot;, &quot;us&quot;)</p>
 <p>Contact: <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></p>
 <p>Buzz Slayer (Android, package com.clickplay.buzzslayer) is a casual game where you swat bugs with different tools. This policy explains what happens to information when you play, see ads or buy optional items.</p>
@@ -20,6 +20,11 @@
 </ul>
 <h2>2. What stays on your device</h2>
 <p>Your progress (levels, unlocked tools, in-game currency, settings, language) is saved in files on your phone. We cannot see it and it is not uploaded by us. It is deleted when you uninstall the game or clear its data.</p>
+<h2>2a. Invites</h2>
+<p><strong>Invite a friend.</strong> The Android version has an invite feature that runs on ClickPlay’s own server (a Cloudflare Worker). The game creates a random ID (not a hardware or advertising ID), keeps it on your device and sends it with each request to our server. You get a short invite code. When a code is redeemed, the game sends the random ID, the code, and whether it was typed in or came from a Google Play install link (the Play install referrer is read on your device and only the invite code is sent). The random ID is sent to our server every time the game starts, without you tapping anything, to check for invite rewards.</p>
+<p><strong>Our server: what is kept.</strong> These requests do not include your e-mail, hardware ID, advertising ID, contacts or location. The connection uses HTTPS. The server stores only a hashed form of the random ID. Cloudflare processes requests, including your IP address, as our service provider; our code does not store your IP address. Request (invocation) logs are off; only error logs are written, and Cloudflare keeps them for at most 7 days. Server records are kept until you delete them or ask us to.</p>
+<p><strong>Deleting your server data.</strong> There is no in-game button for this. E-mail <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a> with the subject “Buzz Slayer data deletion” and your invite code (shown on the invite screen). If you have no code, tell us roughly when you installed the game and we will do what we can. A record under the hashed ID stays (that you already used a code, and invite reward counters) so that rewards cannot be claimed twice. We also keep a rate-limit counter: the number of requests in a one-minute or one-hour window, under the game and hashed ID. Old counters are removed by an automatic cleanup that runs now and then when our server receives requests, normally once they are a few hours old.</p>
+<p>Uninstalling the game does not delete the records on our server.</p>
 <h2>3. Purchases (Google Play Billing and RevenueCat)</h2>
 <p>Optional purchases are: remove ads, tools, cosmetic sets, a starter pack, a season pass and gem packs.</p>
 <ul>
@@ -42,11 +47,11 @@
 <li>More information: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a> .</li>
 </ul>
 <h2>6. Permissions</h2>
-<p>The app uses: internet access and network status (for ads, analytics, crash reports and purchases), Google Play billing (to make purchases), the advertising ID (AD_ID, for ads, see 4) and vibration (for haptic feedback, which you can turn off in the game&#x27;s settings or in Android). It does not use your location, contacts, camera, microphone, photos or files.</p>
+<p>The app uses: internet access and network status (for ads, analytics, crash reports, purchases and invites), Google Play billing (to make purchases), the advertising ID (AD_ID, for ads, see 4) and vibration (for haptic feedback, which you can turn off in the game&#x27;s settings or in Android). It does not use your location, contacts, camera, microphone, photos or files.</p>
 <h2>7. Children</h2>
 <p>Buzz Slayer is intended for people aged 13 and over and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has used the game or made a purchase, or that we hold a child&#x27;s data, contact us at the address above and we will delete it.</p>
 <h2>8. Your choices and your rights</h2>
-<p>You can stop all data use by uninstalling the game; clearing the game data on your phone removes your local progress. You can reset your advertising ID in Android and change your ad consent in the game&#x27;s settings.</p>
+<p>Uninstalling the game stops further data collection; records already on our server stay until deleted (see section 2a). Clearing the game data on your phone removes your local progress. You can reset your advertising ID in Android and change your ad consent in the game&#x27;s settings.</p>
 <p>You can ask us to delete the data we hold about you, or to give you access to it, by writing to <a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a>. We will also ask RevenueCat and Firebase to delete the records linked to your identifiers. Because we identify you only by random identifiers, we may ask you for your RevenueCat app user ID, Firebase installation ID or Google Play order number so that we can find your records. Purchases are also recorded by Google Play under your Google account; manage those through Google.</p>
 <p>Depending on where you live, in particular under the EU/UK GDPR and the Turkish Personal Data Protection Law (KVKK), you have the right to: access your data, have it corrected, have it deleted, object to its processing, and complain to your data protection authority (in Turkey, the Personal Data Protection Authority, KVKK; in the EU/UK, your national authority).</p>
 <p>Legal bases: purchase data is processed to provide what you bought (performance of a contract) and to meet legal duties; advertising and analytics data is processed on the basis of your consent where the law requires it; crash diagnostics are processed on the basis of our legitimate interest in keeping the game stable and secure. Google and RevenueCat may process data in the United States and other countries under their own safeguards.</p>
