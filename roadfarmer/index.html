@@ -5,18 +5,18 @@
 </head><body>
 <p><a href="tr.html">Türkçe</a></p>
 <h1>Road Farmer: Privacy Policy</h1>
-<p>Effective date: 2026-12-14</p>
+<p>Effective date: 2026-12-25</p>
 <p>ClickPlay Games ("we") publishes the Android game "Road Farmer" (package <code>com.clickplay.roadfarmer</code>). This policy explains what data is handled when you play the current Godot remake build, based on what the shipped code actually does.</p>
 <h2>1. Summary</h2>
 <ul>
 <li>No account and no sign-in. We do not ask for your name, e-mail, phone number, contacts, photos, microphone or precise location.</li>
 <li>We do not sell your personal data.</li>
-<li>We run no game server and no analytics, Firebase or crash-reporting service of our own. The game uses Google AdMob for ads and Google Play Billing with RevenueCat for optional in-app purchases.</li>
+<li>We run no account system and no analytics, Firebase or crash-reporting service of our own. The only server of ours that the game contacts is a small invite service (see section 5). The game uses Google AdMob for ads and Google Play Billing with RevenueCat for optional in-app purchases.</li>
 <li>Game progress, settings and local purchase status stay on your device; the game does not upload them to us.</li>
 <li>Where required by law, Google User Messaging Platform (UMP) asks for your ad consent before any ad request, with a non-personalised ads option; you can change your choice anytime in Settings &gt; Privacy.</li>
 </ul>
 <h2>2. Data stored on your device</h2>
-<p>Progress (wallet, jobs, farm and garage state), settings (language, audio, controls, quality) and a local cache of owned non-consumable items stay on your device as local files. We do not receive these files. Android cloud backup is turned off, and local files are removed when you uninstall the game or clear its storage.</p>
+<p>Progress (wallet, jobs, farm and garage state), settings (language, audio, controls, quality), a local cache of owned non-consumable items and pending-purchase records, including store transaction IDs, stay on your device as local files. We do not receive these files. Android cloud backup is turned off, and local files are removed when you uninstall the game or clear its storage.</p>
 <h2>3. Advertising (Google AdMob)</h2>
 <p>The game shows optional rewarded videos ("watch an ad for a bonus") and occasional interstitial ads between jobs, served by Google AdMob. Interstitial ads stop permanently after any purchase; rewarded videos remain optional.</p>
 <p>Before any ad request, Google User Messaging Platform (UMP) shows a consent form where required (for example in the EEA and UK). You can choose personalised or non-personalised ads, and reopen your choice later under Settings &gt; Privacy.</p>
@@ -24,24 +24,32 @@
 <p>Note for returning players: the older Unity version of Road Farmer also used Google Mobile Ads (AdMob). This remake update continues to use AdMob with the UMP consent flow above.</p>
 <h2>4. In-app purchases (Google Play Billing &amp; RevenueCat)</h2>
 <p>Optional in-app purchases are billed by Google Play; we never receive your card or payment details. Purchases are verified and restored through Google Play Billing and RevenueCat. RevenueCat receives your purchase receipts, purchase history (products bought and transaction identifiers) and a random anonymous app user ID generated for the install. You can restore non-consumable purchases anytime using "Restore purchases" in the shop. This is not an account: no name or e-mail is collected.</p>
-<h2>5. Sharing</h2>
-<p>The game has no share feature and does not upload clips or screenshots.</p>
+<h2>5. Invite a friend and sharing</h2>
+<p>The game lets you invite friends with a short code and share your score. Sharing is your choice: the game prepares a text (and, when you share a score, a score card image) on your device and passes it to the app you choose in the Android share sheet, or copies the text to the clipboard. We do not receive it, and we do not upload clips or screenshots.</p>
+<p>To give invite rewards, the game uses a small server of ours (clickplay-api). It sends only:</p>
+<ul>
+<li>a random ID that the game creates on first use and keeps on your device; it is not linked to your name, e-mail, advertising ID or any account;</li>
+<li>your invite code, or the code you enter, and whether it was typed in or came through the Google Play install link (Play Install Referrer);</li>
+<li>the usual technical data of any internet request, such as your IP address, which our service does not store. If a request fails, a technical error log may be kept for up to 7 days.</li>
+</ul>
+<p>Requests happen when you open the invite screen or share a score (to get your code), when you enter a friend's code, and each time the game starts, when it checks whether friends joined with your code and, until our server has given a final answer, whether you installed through a friend's link. Your name, progress and purchases are not sent. The server keeps your random ID only in scrambled (hashed) form. With it, it keeps your invite code, the code you used and how it arrived, the scrambled ID of the friend who invited you, dates, reward counters and short-lived request counters, so that each reward is paid once and the service is not misused. Nothing is shared with advertisers.</p>
 <h2>6. Permissions</h2>
 <p>The Android build may request:</p>
 <ul>
-<li>Internet and network state — used by the AdMob and RevenueCat SDKs; the game's own code makes no network requests to our servers;</li>
+<li>Internet and network state — used by the AdMob and RevenueCat SDKs and by the invite feature described in section 5;</li>
+<li>Install referrer service (<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>) — used to read an invite code from the Google Play install link (see section 5);</li>
 <li>Vibration — optional haptic feedback;</li>
 <li>Billing (<code>com.android.vending.BILLING</code>) — in-app purchases via Google Play;</li>
 <li>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>) — used by AdMob for advertising and fraud prevention.</li>
 </ul>
 <p>We do not request access to your camera, microphone, contacts, photos or precise location.</p>
 <h2>7. Processing, security and transfers</h2>
-<p>We do not sell personal data and we do not run a backend that collects your gameplay data. Google (AdMob, UMP, Google Play) and RevenueCat process data over encrypted connections under their own privacy policies and may process data outside your country in accordance with those policies.</p>
+<p>We do not sell personal data and we do not run a backend that collects your gameplay data; our invite service stores only what section 5 lists. It is reached over an encrypted (HTTPS) connection and runs on Cloudflare, which processes the data for us and may do so outside your country. Google (AdMob, UMP, Google Play) and RevenueCat process data over encrypted connections under their own privacy policies and may process data outside your country in accordance with those policies.</p>
 <h2>8. Audience (13+)</h2>
 <p>Road Farmer is intended for a general audience aged 13 and older and is not directed to children under 13. We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided personal data, please contact us.</p>
 <h2>9. Your rights and data deletion</h2>
 <p>Depending on where you live (for example under the GDPR or the Turkish Personal Data Protection Law, KVKK), you may request access, correction or deletion of your personal data, object to processing, withdraw consent or lodge a complaint with your data protection authority.</p>
-<p>Because we run no accounts and store progress only on your device, uninstalling the game or clearing its storage removes all local data. To delete data linked to your anonymous app user ID at RevenueCat, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Road Farmer data deletion" and we will forward the request. You can reset or delete your advertising ID in your device settings. Please do not send payment card details.</p>
+<p>Because we run no accounts and store progress only on your device, uninstalling the game or clearing its storage removes all local data. To delete data linked to your anonymous app user ID at RevenueCat, e-mail <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> with the subject "Road Farmer data deletion" and we will forward the request. You can reset or delete your advertising ID in your device settings. Invite data on our server is tied only to the random ID, not to your name or e-mail. If you reinstall the game or clear its storage, a new random ID is made. To have your invite data deleted, write to the same address and include your invite code (shown on the invite screen); without the code we cannot find the record. After deletion only a scrambled (hashed) marker and reward counters stay, so that the same reward cannot be collected twice; short-lived request counters linked to the scrambled ID are removed later by an automatic cleanup. Please do not send payment card details.</p>
 <h2>10. Changes</h2>
 <p>If our data handling changes, we will update this page and the effective date above.</p>
 <h2>11. Contact</h2>

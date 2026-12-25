@@ -5,18 +5,18 @@
 </head><body>
 <p><a href="index.html">English</a></p>
 <h1>Road Farmer: Gizlilik Politikası</h1>
-<p>Yürürlük tarihi: 2026-12-14</p>
+<p>Yürürlük tarihi: 2026-12-25</p>
 <p>ClickPlay Games ("biz"), "Road Farmer" adlı Android oyununu (paket adı <code>com.clickplay.roadfarmer</code>) yayımlar. Bu politika, mevcut Godot yeniden yapım sürümünü oynarken hangi verilerin işlendiğini, yayındaki kodun gerçekte ne yaptığına göre açıklar.</p>
 <h2>1. Özet</h2>
 <ul>
 <li>Hesap ve oturum açma yoktur. Adını, e-postanı, telefon numaranı, kişilerini, fotoğraflarını, mikrofonunu veya kesin konumunu istemeyiz.</li>
 <li>Kişisel verilerini satmayız.</li>
-<li>Oyun sunucumuz ve kendimize ait analitik, Firebase veya çökme raporlama servisimiz yoktur. Oyun, reklamlar için Google AdMob ve isteğe bağlı uygulama içi satın almalar için RevenueCat ile Google Play Billing kullanır.</li>
+<li>Hesap sistemimiz ve kendimize ait analitik, Firebase veya çökme raporlama servisimiz yoktur. Oyunun bağlandığı tek sunucumuz küçük bir davet servisidir (bölüm 5). Oyun, reklamlar için Google AdMob ve isteğe bağlı uygulama içi satın almalar için RevenueCat ile Google Play Billing kullanır.</li>
 <li>Oyun ilerlemesi, ayarlar ve yerel satın alma durumu cihazında kalır; bize yüklenmez.</li>
 <li>Yasanın gerektirdiği yerlerde, herhangi bir reklam isteğinden önce Google User Messaging Platform (UMP) onay ister ve kişiselleştirilmemiş reklam seçeneği sunar; tercihini istediğin zaman Ayarlar &gt; Gizlilik bölümünden değiştirebilirsin.</li>
 </ul>
 <h2>2. Cihazında saklanan veriler</h2>
-<p>İlerlemen (cüzdan, görevler, çiftlik ve garaj durumu), ayarların (dil, ses, kontroller, kalite) ve sahip olduğun tek seferlik ürünlerin yerel önbelleği cihazında yerel dosya olarak saklanır. Bu dosyalar bize gönderilmez. Android bulut yedeklemesi kapalıdır; oyunu kaldırdığında veya uygulama verilerini temizlediğinde yerel dosyalar silinir.</p>
+<p>İlerlemen (cüzdan, görevler, çiftlik ve garaj durumu), ayarların (dil, ses, kontroller, kalite), sahip olduğun tek seferlik ürünlerin yerel önbelleği ve mağaza işlem kimlikleri dahil bekleyen satın alma kayıtları cihazında yerel dosya olarak saklanır. Bu dosyalar bize gönderilmez. Android bulut yedeklemesi kapalıdır; oyunu kaldırdığında veya uygulama verilerini temizlediğinde yerel dosyalar silinir.</p>
 <h2>3. Reklamlar (Google AdMob)</h2>
 <p>Oyun, Google AdMob üzerinden isteğe bağlı ödüllü videolar ("reklam izle, bonus kazan") ve işler arasında ara sıra ara (interstitial) reklamlar gösterir. Herhangi bir satın alma sonrası ara reklamlar kalıcı olarak durur; ödüllü videolar isteğe bağlı kalır.</p>
 <p>Herhangi bir reklam isteğinden önce, gereken yerlerde (örneğin AEA ve Birleşik Krallık) Google User Messaging Platform (UMP) bir onay formu gösterir. Kişiselleştirilmiş veya kişiselleştirilmemiş reklam seçebilir, tercihini sonradan Ayarlar &gt; Gizlilik bölümünden yeniden açıp değiştirebilirsin.</p>
@@ -24,24 +24,32 @@
 <p>Eski oyuncular için not: Road Farmer'ın eski Unity sürümü de Google Mobile Ads (AdMob) kullanıyordu. Bu yeniden yapım güncellemesi de yukarıdaki UMP onay akışıyla AdMob kullanır.</p>
 <h2>4. Uygulama içi satın almalar (Google Play Billing ve RevenueCat)</h2>
 <p>İsteğe bağlı uygulama içi satın almaların ödemesini Google Play işler; kart veya ödeme bilgilerin bize ulaşmaz. Satın almalar, Google Play Billing ve RevenueCat üzerinden doğrulanır ve geri yüklenir. RevenueCat, satın alma makbuzlarını, satın alma geçmişini (alınan ürünler ve işlem kimlikleri) ve bu kurulum için oluşturulan rastgele anonim uygulama kullanıcı kimliğini alır. Tek seferlik satın almalarını istediğin zaman mağazadaki "Satın alımları geri yükle" düğmesiyle geri yükleyebilirsin. Bu bir hesap değildir: ad veya e-posta toplanmaz.</p>
-<h2>5. Paylaşım</h2>
-<p>Oyunda paylaşım özelliği yoktur; video veya ekran görüntüsü yüklenmez.</p>
+<h2>5. Arkadaşını davet et ve paylaşım</h2>
+<p>Oyun, kısa bir kodla arkadaşlarını davet etmeni ve skorunu paylaşmanı sağlar. Paylaşım senin tercihindir: oyun cihazında bir metin (skor paylaştığında ayrıca bir skor kartı görseli) hazırlar ve bunu Android paylaşım ekranında seçtiğin uygulamaya verir ya da metni panoya kopyalar. Bunu biz almayız; video veya ekran görüntüsü de yüklemeyiz.</p>
+<p>Davet ödüllerini vermek için oyun, bize ait küçük bir sunucu (clickplay-api) kullanır. Yalnızca şunları gönderir:</p>
+<ul>
+<li>oyunun ilk kullanımda oluşturup cihazında sakladığı rastgele bir kimlik; adın, e-postan, reklam kimliğin veya herhangi bir hesapla ilişkilendirilmez;</li>
+<li>davet kodun veya girdiğin kod ve bu kodun elle girilip girilmediği ya da Google Play yükleme bağlantısından (Play Install Referrer) gelip gelmediği;</li>
+<li>her internet isteğinde olduğu gibi IP adresin gibi teknik veriler; davet servisimiz bunu saklamaz. Bir istek hata verirse teknik hata kaydı en fazla 7 gün tutulabilir.</li>
+</ul>
+<p>İstekler şu anlarda yapılır: davet ekranını açtığında veya skor paylaştığında (kodunu almak için), bir arkadaşının kodunu girdiğinde ve oyun her açıldığında; oyun o zaman kodunla arkadaşlarının katılıp katılmadığına ve sunucumuz kesin yanıt verene kadar bir arkadaşının bağlantısıyla yükleyip yüklemediğine bakar. Adın, ilerlemen ve satın alımların gönderilmez. Sunucu rastgele kimliğini yalnızca karıştırılmış (özetlenmiş) biçimde saklar. Bununla birlikte davet kodunu, kullandığın kodu ve nasıl geldiğini, seni davet eden arkadaşının karıştırılmış kimliğini, tarihleri, ödül sayaçlarını ve kısa süreli istek sayaçlarını tutar; böylece her ödül bir kez verilir ve servis kötüye kullanılmaz. Reklam verenlerle hiçbir şey paylaşılmaz.</p>
 <h2>6. İzinler</h2>
 <p>Android derlemesi şunları isteyebilir:</p>
 <ul>
-<li>İnternet ve ağ durumu — AdMob ve RevenueCat SDK'ları tarafından kullanılır; oyunun kendi kodu sunucularımıza ağ isteği göndermez;</li>
+<li>İnternet ve ağ durumu — AdMob ve RevenueCat SDK'ları ile 5. bölümdeki davet özelliği tarafından kullanılır;</li>
+<li>Yükleme yönlendirme hizmeti (<code>com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE</code>) — Google Play yükleme bağlantısındaki davet kodunu okumak için kullanılır (bkz. bölüm 5);</li>
 <li>Titreşim — isteğe bağlı dokunsal geri bildirim;</li>
 <li>Faturalandırma (<code>com.android.vending.BILLING</code>) — Google Play üzerinden uygulama içi satın almalar;</li>
 <li>Reklam kimliği (<code>com.google.android.gms.permission.AD_ID</code>) — AdMob tarafından reklam ve sahtekârlık önleme için kullanılır.</li>
 </ul>
 <p>Kamera, mikrofon, kişiler, fotoğraflar veya kesin konum izni istemeyiz.</p>
 <h2>7. İşleme, güvenlik ve aktarım</h2>
-<p>Kişisel verileri satmayız ve oyun verini toplayan bir arka uç işletmiyoruz. Google (AdMob, UMP, Google Play) ve RevenueCat verileri şifreli bağlantılar üzerinden kendi gizlilik politikalarına göre işler ve bu politikalar uyarınca bulunduğun ülke dışında işleyebilir.</p>
+<p>Kişisel verileri satmayız ve oyun verini toplayan bir arka uç işletmiyoruz; davet servisimiz yalnızca 5. bölümde sayılanları saklar. Bu servise şifreli (HTTPS) bağlantıyla ulaşılır; servis Cloudflare üzerinde çalışır; Cloudflare verileri bizim adımıza işler ve bunu bulunduğun ülke dışında yapabilir. Google (AdMob, UMP, Google Play) ve RevenueCat verileri şifreli bağlantılar üzerinden kendi gizlilik politikalarına göre işler ve bu politikalar uyarınca bulunduğun ülke dışında işleyebilir.</p>
 <h2>8. Hedef kitle (13+)</h2>
 <p>Road Farmer, 13 yaş ve üzeri genel kitle içindir; 13 yaşından küçük çocuklara yönelik değildir. 13 yaşından küçük çocuklardan bilerek kişisel veri toplamayız. 13 yaşından küçük bir çocuğun kişisel veri sağladığını düşünüyorsan lütfen bize yaz.</p>
 <h2>9. Hakların ve veri silme</h2>
 <p>Yaşadığın yere göre (örneğin 6698 sayılı KVKK veya GDPR kapsamında) kişisel verilerine erişme, düzeltilmesini veya silinmesini isteme, işlenmesine itiraz etme, onayını geri çekme ve veri koruma kurumuna şikâyette bulunma hakların olabilir.</p>
-<p>Hesap işletmediğimiz ve ilerlemeyi yalnız cihazında sakladığımız için, oyunu kaldırmak veya uygulama verilerini temizlemek tüm yerel verileri siler. RevenueCat'te anonim uygulama kullanıcı kimliğine bağlı verilerin silinmesi için <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> adresine "Road Farmer veri silme" konulu e-posta gönder; talebini ileteceğiz. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsin. Lütfen ödeme kartı bilgisi gönderme.</p>
+<p>Hesap işletmediğimiz ve ilerlemeyi yalnız cihazında sakladığımız için, oyunu kaldırmak veya uygulama verilerini temizlemek tüm yerel verileri siler. RevenueCat'te anonim uygulama kullanıcı kimliğine bağlı verilerin silinmesi için <strong><a href="mailto:clickplaygames1@gmail.com">clickplaygames1@gmail.com</a></strong> adresine "Road Farmer veri silme" konulu e-posta gönder; talebini ileteceğiz. Reklam kimliğini cihaz ayarlarından sıfırlayabilir veya silebilirsin. Sunucumuzdaki davet verisi yalnızca rastgele kimliğe bağlıdır; adına veya e-postana bağlı değildir. Oyunu yeniden kurarsan veya uygulama verilerini temizlersen yeni bir rastgele kimlik oluşur. Davet verinin silinmesi için aynı adrese yaz ve davet kodunu ekle (davet ekranında görünür); kod olmadan kaydı bulamayız. Silme işleminden sonra yalnızca karıştırılmış (özetlenmiş) bir işaret ve ödül sayaçları kalır; böylece aynı ödül iki kez alınamaz; karıştırılmış kimliğe bağlı kısa süreli istek sayaçlarını ise otomatik temizlik sonradan siler. Lütfen ödeme kartı bilgisi gönderme.</p>
 <h2>10. Değişiklikler</h2>
 <p>Veri işleme şeklimiz değişirse bu sayfayı ve yukarıdaki yürürlük tarihini güncelleriz.</p>
 <h2>11. İletişim</h2>
